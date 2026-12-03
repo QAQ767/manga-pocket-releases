@@ -4,14 +4,14 @@
 
 ## 下载
 
-当前正式版：**1.3.0**。
+当前正式版：**1.3.1**。
 
 | 平台 | 下载直达 | 使用方式 |
 | --- | --- | --- |
-| Android 8.0 及以上 | [下载 APK](https://github.com/QAQ767/manga-pocket-releases/releases/download/v1.3.0/manga-pocket-1.3.0.apk) | 打开安装；已有旧版可直接覆盖，保留书架 |
-| Windows x64 | [下载便携版 ZIP](https://github.com/QAQ767/manga-pocket-releases/releases/download/v1.3.0/manga-pocket-1.3.0-windows-x64.zip) | 完整解压后运行 `MangaPocket.exe`，无需另装 Java |
+| Android 8.0 及以上 | [下载 APK](https://github.com/QAQ767/manga-pocket-releases/releases/download/v1.3.1/manga-pocket-1.3.1.apk) | 打开安装；已有旧版可直接覆盖，保留书架 |
+| Windows x64 | [下载便携版 ZIP](https://github.com/QAQ767/manga-pocket-releases/releases/download/v1.3.1/manga-pocket-1.3.1-windows-x64.zip) | 完整解压后运行 `MangaPocket.exe`，无需另装 Java |
 
-[最新发布页](https://github.com/QAQ767/manga-pocket-releases/releases/latest) · [历史版本与更新说明](https://github.com/QAQ767/manga-pocket-releases/releases) · [SHA-256 校验文件](https://github.com/QAQ767/manga-pocket-releases/releases/download/v1.3.0/SHA256SUMS.txt)
+[最新发布页](https://github.com/QAQ767/manga-pocket-releases/releases/latest) · [历史版本与更新说明](https://github.com/QAQ767/manga-pocket-releases/releases) · [SHA-256 校验文件](https://github.com/QAQ767/manga-pocket-releases/releases/download/v1.3.1/SHA256SUMS.txt)
 
 升级前无需卸载；Windows 请先退出程序，再替换程序文件。安装包下载需要能够访问 GitHub。
 
